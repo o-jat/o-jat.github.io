@@ -1,6 +1,6 @@
 # O-JAT project page
 
-[Live webpage](https://o-jat.github.io/) · [Code](https://github.com/o-jat/O-JATf) · [Paper]() (coming soon)
+[Live webpage](https://o-jat.github.io/) · [Code](https://github.com/o-jat/O-JAT) · [Paper]() (coming soon)
 
 A self-contained static project page. No installation or build step is needed.
 
