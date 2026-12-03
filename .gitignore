@@ -14,3 +14,6 @@ service-account*.json
 .huggingface/
 .aws/
 .ssh/
+
+# Do not publish manuscript files
+*.[pP][dD][fF]
