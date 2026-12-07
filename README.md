@@ -1,6 +1,6 @@
 # O-JAT project page
 
-[Live webpage](https://o-jat.github.io/) · [Code](https://github.com/o-jat/O-JAT) · [Paper]() (coming soon)
+[Live webpage](https://o-jat.github.io/) · [Code](https://github.com/o-jat/O-JAT) · [Paper](http://arxiv.org/abs/2612.06478)
 
 A self-contained static project page. No installation or build step is needed.
 
@@ -19,4 +19,4 @@ Mei Yuan is marked as Project Lead; Min Xu is marked as Corresponding Author. Le
 
 Publish this repository as `o-jat/o-jat.github.io`. In Settings → Pages, select **Deploy from a branch**, branch **main**, and folder **/ (root)**. The site is served at https://o-jat.github.io/. The `.nojekyll` file keeps deployment static without a Jekyll build.
 
-The public paper link is intentionally empty until a URL is available. Update the `data-paper-link` anchor in `index.html`, remove `aria-disabled` and `paper-pending`, and update both READMEs when the paper is published.
+The Paper button links to the arXiv preprint. The final Citation section provides its BibTeX entry.
